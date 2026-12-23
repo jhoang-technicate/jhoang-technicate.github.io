@@ -2,137 +2,137 @@ function initGrievanceForm() {
     //build Grievance form
     let grievanceTemplate = `
         <style>
-            .bd-6b2c0e85db4fc-control-group {
+            .bd-6b2c134587cef-control-group {
                 margin-bottom: 20px;
             }
-            .bd-6b2c0e85db4fc-control-label {
+            .bd-6b2c134587cef-control-label {
                 float: left;
                 width: 160px;
                 padding-top: 5px;
                 text-align: right;
             }
-            .bd-6b2c0e85db4fc-controls {
+            .bd-6b2c134587cef-controls {
                 margin-left: 180px;
             }
-            #bd-6b2c0e85db4fc-grievanceForm.validated input:invalid,
-            #bd-6b2c0e85db4fc-grievanceForm.validated select:invalid
+            #bd-6b2c134587cef-grievanceForm.validated input:invalid,
+            #bd-6b2c134587cef-grievanceForm.validated select:invalid
              {
                 border: 1px solid red;
             }
-            .bd-6b2c0e85db4fc-required-label {
+            .bd-6b2c134587cef-required-label {
                 color: red;
             }
         </style>
-        <form id="bd-6b2c0e85db4fc-grievanceForm" accept-charset="utf-8">
+        <form id="bd-6b2c134587cef-grievanceForm" accept-charset="utf-8">
             <div>
                 <h4>Requester Information</h4>
-                <div class="bd-6b2c0e85db4fc-control-group">
-                    <label for="bd-6b2c0e85db4fc-RequesterFirstName" class="bd-6b2c0e85db4fc-control-label"><span class="bd-6b2c0e85db4fc-required-label">*</span> Name:</label>
-                    <div class="bd-6b2c0e85db4fc-controls">
-                        <input type="text" name="RequesterFirstName" value="" id="bd-6b2c0e85db4fc-RequesterFirstName" placeholder="First Name" required />
-                        <input type="text" name="RequesterLastName" value="" id="bd-6b2c0e85db4fc-RequesterLastName" placeholder="Last Name" aria-label="Last Name" required />
+                <div class="bd-6b2c134587cef-control-group">
+                    <label for="bd-6b2c134587cef-RequesterFirstName" class="bd-6b2c134587cef-control-label"><span class="bd-6b2c134587cef-required-label">*</span> Name:</label>
+                    <div class="bd-6b2c134587cef-controls">
+                        <input type="text" name="RequesterFirstName" value="" id="bd-6b2c134587cef-RequesterFirstName" placeholder="First Name" required />
+                        <input type="text" name="RequesterLastName" value="" id="bd-6b2c134587cef-RequesterLastName" placeholder="Last Name" aria-label="Last Name" required />
                     </div>
                 </div>
-                <div class="bd-6b2c0e85db4fc-control-group">
-                    <label for="bd-6b2c0e85db4fc-RequesterPhone" class="bd-6b2c0e85db4fc-control-label">Phone Number:</label>
-                    <div class="bd-6b2c0e85db4fc-controls">
-                        <input type="tel" name="RequesterPhone" value="" class="bd-6b2c0e85db4fc-poc" id="bd-6b2c0e85db4fc-RequesterPhone" required />
+                <div class="bd-6b2c134587cef-control-group">
+                    <label for="bd-6b2c134587cef-RequesterPhone" class="bd-6b2c134587cef-control-label">Phone Number:</label>
+                    <div class="bd-6b2c134587cef-controls">
+                        <input type="tel" name="RequesterPhone" value="" class="bd-6b2c134587cef-poc" id="bd-6b2c134587cef-RequesterPhone" required />
                     </div>
                 </div>
-                <div class="bd-6b2c0e85db4fc-control-group">
-                    <label for="bd-6b2c0e85db4fc-RequesterEmail" class="bd-6b2c0e85db4fc-control-label">Email:</label>
-                    <div class="bd-6b2c0e85db4fc-controls">
-                        <input type="email" name="RequesterEmail" value="" class="bd-6b2c0e85db4fc-poc" id="bd-6b2c0e85db4fc-RequesterEmail" required />
+                <div class="bd-6b2c134587cef-control-group">
+                    <label for="bd-6b2c134587cef-RequesterEmail" class="bd-6b2c134587cef-control-label">Email:</label>
+                    <div class="bd-6b2c134587cef-controls">
+                        <input type="email" name="RequesterEmail" value="" class="bd-6b2c134587cef-poc" id="bd-6b2c134587cef-RequesterEmail" required />
                     </div>
                 </div>
-                <div class="bd-6b2c0e85db4fc-control-group">
-                    <div class="bd-6b2c0e85db4fc-controls">
-                        <span class="bd-6b2c0e85db4fc-required-label">*</span> Please provide either an email or phone number.
+                <div class="bd-6b2c134587cef-control-group">
+                    <div class="bd-6b2c134587cef-controls">
+                        <span class="bd-6b2c134587cef-required-label">*</span> Please provide either an email or phone number.
                     </div>
                 </div>
-                <div class="bd-6b2c0e85db4fc-control-group">
-                    <label class="bd-6b2c0e85db4fc-control-label">Is submitter different:</label>
-                    <div class="bd-6b2c0e85db4fc-controls">
-                        <label class="radio"><input type="radio" name="SubmitterDifferent" value="yes" id="bd-6b2c0e85db4fc-SubmitterDifferent_Yes" /> Yes</label>
-                        <label class="radio"><input type="radio" name="SubmitterDifferent" value="no" id="bd-6b2c0e85db4fc-SubmitterDifferent_No" checked /> No</label>
+                <div class="bd-6b2c134587cef-control-group">
+                    <label class="bd-6b2c134587cef-control-label">Is submitter different:</label>
+                    <div class="bd-6b2c134587cef-controls">
+                        <label class="radio"><input type="radio" name="SubmitterDifferent" value="yes" id="bd-6b2c134587cef-SubmitterDifferent_Yes" /> Yes</label>
+                        <label class="radio"><input type="radio" name="SubmitterDifferent" value="no" id="bd-6b2c134587cef-SubmitterDifferent_No" checked /> No</label>
                     </div>
                 </div>
-                <div id="bd-6b2c0e85db4fc-submitterDetails" style="display: none;">
+                <div id="bd-6b2c134587cef-submitterDetails" style="display: none;">
                     <hr />
                     <h4>Submitter Information</h4>
-                    <div class="bd-6b2c0e85db4fc-control-group">
-                        <label for="bd-6b2c0e85db4fc-SubmitterFirstName" class="bd-6b2c0e85db4fc-control-label">Name:</label>
-                        <div class="bd-6b2c0e85db4fc-controls">
-                            <input type="text" name="SubmitterFirstName" value="" id="bd-6b2c0e85db4fc-SubmitterFirstName" placeholder="First Name" />
-                            <input type="text" name="SubmitterLastName" value="" id="bd-6b2c0e85db4fc-SubmitterLastName" placeholder="Last Name" aria-label="Last Name" />
+                    <div class="bd-6b2c134587cef-control-group">
+                        <label for="bd-6b2c134587cef-SubmitterFirstName" class="bd-6b2c134587cef-control-label">Name:</label>
+                        <div class="bd-6b2c134587cef-controls">
+                            <input type="text" name="SubmitterFirstName" value="" id="bd-6b2c134587cef-SubmitterFirstName" placeholder="First Name" />
+                            <input type="text" name="SubmitterLastName" value="" id="bd-6b2c134587cef-SubmitterLastName" placeholder="Last Name" aria-label="Last Name" />
                         </div>
                     </div>
-                    <div class="bd-6b2c0e85db4fc-control-group">
-                        <label for="bd-6b2c0e85db4fc-SubmitterPhone" class="bd-6b2c0e85db4fc-control-label">Phone Number:</label>
-                        <div class="bd-6b2c0e85db4fc-controls">
-                            <input type="tel" name="SubmitterPhone" value="" class="bd-6b2c0e85db4fc-poc" id="bd-6b2c0e85db4fc-SubmitterPhone" data-submitter="1" />
+                    <div class="bd-6b2c134587cef-control-group">
+                        <label for="bd-6b2c134587cef-SubmitterPhone" class="bd-6b2c134587cef-control-label">Phone Number:</label>
+                        <div class="bd-6b2c134587cef-controls">
+                            <input type="tel" name="SubmitterPhone" value="" class="bd-6b2c134587cef-poc" id="bd-6b2c134587cef-SubmitterPhone" data-submitter="1" />
                         </div>
                     </div>
-                    <div class="bd-6b2c0e85db4fc-control-group">
-                        <label for="bd-6b2c0e85db4fc-SubmitterEmail" class="bd-6b2c0e85db4fc-control-label">Email:</label>
-                        <div class="bd-6b2c0e85db4fc-controls">
-                            <input type="email" name="SubmitterEmail" value="" class="bd-6b2c0e85db4fc-poc" id="bd-6b2c0e85db4fc-SubmitterEmail" data-submitter="1" />
+                    <div class="bd-6b2c134587cef-control-group">
+                        <label for="bd-6b2c134587cef-SubmitterEmail" class="bd-6b2c134587cef-control-label">Email:</label>
+                        <div class="bd-6b2c134587cef-controls">
+                            <input type="email" name="SubmitterEmail" value="" class="bd-6b2c134587cef-poc" id="bd-6b2c134587cef-SubmitterEmail" data-submitter="1" />
                         </div>
                     </div>
-                    <div class="bd-6b2c0e85db4fc-control-group">
-                        <div class="bd-6b2c0e85db4fc-controls">
-                            <span class="bd-6b2c0e85db4fc-required-label">*</span> Please provide either an email or phone number.
+                    <div class="bd-6b2c134587cef-control-group">
+                        <div class="bd-6b2c134587cef-controls">
+                            <span class="bd-6b2c134587cef-required-label">*</span> Please provide either an email or phone number.
                         </div>
                     </div>
-                    <div class="bd-6b2c0e85db4fc-control-group" style="margin-bottom: 10px;">
-                        <label for="bd-6b2c0e85db4fc-SubmitterTitle" class="bd-6b2c0e85db4fc-control-label">Relationship to Requester:</label>
-                        <div class="bd-6b2c0e85db4fc-controls">
-                            <input type="text" name="SubmitterTitle" value="" id="bd-6b2c0e85db4fc-SubmitterTitle" />
+                    <div class="bd-6b2c134587cef-control-group" style="margin-bottom: 10px;">
+                        <label for="bd-6b2c134587cef-SubmitterTitle" class="bd-6b2c134587cef-control-label">Relationship to Requester:</label>
+                        <div class="bd-6b2c134587cef-controls">
+                            <input type="text" name="SubmitterTitle" value="" id="bd-6b2c134587cef-SubmitterTitle" />
                         </div>
                     </div><br />
                 </div>
                 <hr />
                 <h4>Location Information</h4>
-                <div class="bd-6b2c0e85db4fc-control-group">
-                    <label for="bd-6b2c0e85db4fc-LocationAddress" class="bd-6b2c0e85db4fc-control-label"><span class="bd-6b2c0e85db4fc-required-label">*</span> Location:</label>
-                    <div class="bd-6b2c0e85db4fc-controls">
-                        <input type="text" name="LocationAddress" value="" id="bd-6b2c0e85db4fc-LocationAddress" required />
+                <div class="bd-6b2c134587cef-control-group">
+                    <label for="bd-6b2c134587cef-LocationAddress" class="bd-6b2c134587cef-control-label"><span class="bd-6b2c134587cef-required-label">*</span> Location:</label>
+                    <div class="bd-6b2c134587cef-controls">
+                        <input type="text" name="LocationAddress" value="" id="bd-6b2c134587cef-LocationAddress" required />
                     </div>
                 </div>
-                <div class="bd-6b2c0e85db4fc-control-group">
-                    <label for="bd-6b2c0e85db4fc-ActualAddress" class="bd-6b2c0e85db4fc-control-label"><span class="bd-6b2c0e85db4fc-required-label">*</span> Address:</label>
-                    <div class="bd-6b2c0e85db4fc-controls">
+                <div class="bd-6b2c134587cef-control-group">
+                    <label for="bd-6b2c134587cef-ActualAddress" class="bd-6b2c134587cef-control-label"><span class="bd-6b2c134587cef-required-label">*</span> Address:</label>
+                    <div class="bd-6b2c134587cef-controls">
                         <span>
-                            <input type="text" name="ActualAddress" value="" id="bd-6b2c0e85db4fc-ActualAddress" required />
+                            <input type="text" name="ActualAddress" value="" id="bd-6b2c134587cef-ActualAddress" required />
                         </span>
                     </div>
                 </div>
-                <div class="bd-6b2c0e85db4fc-control-group">
-                    <label class="bd-6b2c0e85db4fc-control-label"><span class="bd-6b2c0e85db4fc-required-label">*</span> City/State/Zip:</label>
-                    <div class="bd-6b2c0e85db4fc-controls">
+                <div class="bd-6b2c134587cef-control-group">
+                    <label class="bd-6b2c134587cef-control-label"><span class="bd-6b2c134587cef-required-label">*</span> City/State/Zip:</label>
+                    <div class="bd-6b2c134587cef-controls">
                         <span>
-                            <input type="text" name="LocationCity" value="" id="bd-6b2c0e85db4fc-LocationCity" aria-label="City" required />
+                            <input type="text" name="LocationCity" value="" id="bd-6b2c134587cef-LocationCity" aria-label="City" required />
                         </span>
                         <span>
-                            <select name="LocationState" id="bd-6b2c0e85db4fc-LocationState" aria-label="State" required>
+                            <select name="LocationState" id="bd-6b2c134587cef-LocationState" aria-label="State" required>
                                 <option value="AL">AL</option><option value="AK">AK</option><option value="AS">AS</option><option value="AZ">AZ</option><option value="AR">AR</option><option value="CA">CA</option><option value="CO">CO</option><option value="CT">CT</option><option value="DE">DE</option><option value="DC">DC</option><option value="FM">FM</option><option value="FL">FL</option><option value="GA">GA</option><option value="GU">GU</option><option value="HI">HI</option><option value="ID">ID</option><option value="IL">IL</option><option value="IN">IN</option><option value="IA">IA</option><option value="KS">KS</option><option value="KY">KY</option><option value="LA">LA</option><option value="ME">ME</option><option value="MH">MH</option><option value="MD">MD</option><option value="MA">MA</option><option value="MI">MI</option><option value="MN">MN</option><option value="MS">MS</option><option value="MO">MO</option><option value="MT">MT</option><option value="NE">NE</option><option value="NV">NV</option><option value="NH">NH</option><option value="NJ">NJ</option><option value="NM">NM</option><option value="NY">NY</option><option value="NC">NC</option><option value="ND">ND</option><option value="MP">MP</option><option value="OH">OH</option><option value="OK">OK</option><option value="OR">OR</option><option value="PW">PW</option><option value="PA">PA</option><option value="PR">PR</option><option value="RI">RI</option><option value="SC">SC</option><option value="SD">SD</option><option value="TN">TN</option><option value="TX">TX</option><option value="UT">UT</option><option value="VT">VT</option><option value="VI">VI</option><option value="VA">VA</option><option value="WA">WA</option><option value="WV">WV</option><option value="WI">WI</option><option value="WY">WY</option>                            </select>
                         </span>
                         <span>
-                            <input type="text" name="LocationZip" pattern="^[0-9]{5}(?:-[0-9]{4})?$" value="" id="bd-6b2c0e85db4fc-LocationZip" aria-label="ZIP Code" required />
+                            <input type="text" name="LocationZip" pattern="^[0-9]{5}(?:-[0-9]{4})?$" value="" id="bd-6b2c134587cef-LocationZip" aria-label="ZIP Code" required />
                         </span>
                     </div>
                 </div>
-                <div class="bd-6b2c0e85db4fc-control-group">
-                    <label for="bd-6b2c0e85db4fc-LocationNote" class="bd-6b2c0e85db4fc-control-label">Location Notes:</label>
-                    <div class="bd-6b2c0e85db4fc-controls">
-                        <textarea name="LocationNote" cols="40" rows="3" id="bd-6b2c0e85db4fc-LocationNote"></textarea>
+                <div class="bd-6b2c134587cef-control-group">
+                    <label for="bd-6b2c134587cef-LocationNote" class="bd-6b2c134587cef-control-label">Location Notes:</label>
+                    <div class="bd-6b2c134587cef-controls">
+                        <textarea name="LocationNote" cols="40" rows="3" id="bd-6b2c134587cef-LocationNote"></textarea>
                     </div>
                 </div>
                 <hr />
                 <h4>Request Information</h4>
-                <div class="bd-6b2c0e85db4fc-control-group">
-                    <label for="bd-6b2c0e85db4fc-RequestTypeID" class="bd-6b2c0e85db4fc-control-label"><span class="bd-6b2c0e85db4fc-required-label">*</span> Request Type:</label>
-                    <div class="bd-6b2c0e85db4fc-controls">
+                <div class="bd-6b2c134587cef-control-group">
+                    <label for="bd-6b2c134587cef-RequestTypeID" class="bd-6b2c134587cef-control-label"><span class="bd-6b2c134587cef-required-label">*</span> Request Type:</label>
+                    <div class="bd-6b2c134587cef-controls">
                         <span>
                             <select name="RequestTypeID" required>
                                 <option value="" selected="selected">Please Select...</option>
@@ -150,45 +150,45 @@ function initGrievanceForm() {
                         </span>
                     </div>
                 </div>
-                <div class="bd-6b2c0e85db4fc-control-group">
-                    <label class="bd-6b2c0e85db4fc-control-label">Is this ADA-related:</label>
-                    <div class="bd-6b2c0e85db4fc-controls">
+                <div class="bd-6b2c134587cef-control-group">
+                    <label class="bd-6b2c134587cef-control-label">Is this ADA-related:</label>
+                    <div class="bd-6b2c134587cef-controls">
                         <label><input type="radio" name="ADAGrievance" value="1" /> Yes</label>
                         <label><input type="radio" name="ADAGrievance" value="0" /> No</label>
                         <label><input type="radio" name="ADAGrievance" value="-1" checked="checked" /> Undetermined</label>
                     </div>
                 </div>
-                <div class="bd-6b2c0e85db4fc-control-group">
-                    <label class="bd-6b2c0e85db4fc-control-label">Date of Incident:</label>
-                    <div class="bd-6b2c0e85db4fc-controls">
-                        <input type="date" name="IncidentDate" id="bd-6b2c0e85db4fc-IncidentDate" size="16" />
+                <div class="bd-6b2c134587cef-control-group">
+                    <label class="bd-6b2c134587cef-control-label">Date of Incident:</label>
+                    <div class="bd-6b2c134587cef-controls">
+                        <input type="date" name="IncidentDate" id="bd-6b2c134587cef-IncidentDate" size="16" />
                     </div>
                 </div>
-                <div class="bd-6b2c0e85db4fc-control-group">
-                    <label for="bd-6b2c0e85db4fc-RequestReason" class="bd-6b2c0e85db4fc-control-label">Nature of Request:</label>
-                    <div class="bd-6b2c0e85db4fc-controls">
-                        <textarea name="RequestReason" cols="40" rows="3" id="bd-6b2c0e85db4fc-RequestReason"></textarea>
+                <div class="bd-6b2c134587cef-control-group">
+                    <label for="bd-6b2c134587cef-RequestReason" class="bd-6b2c134587cef-control-label">Nature of Request:</label>
+                    <div class="bd-6b2c134587cef-controls">
+                        <textarea name="RequestReason" cols="40" rows="3" id="bd-6b2c134587cef-RequestReason"></textarea>
                     </div>
                 </div>
-                <div class="bd-6b2c0e85db4fc-control-group">
-                    <label for="bd-6b2c0e85db4fc-Notes" class="bd-6b2c0e85db4fc-control-label">Notes:</label>
-                    <div class="bd-6b2c0e85db4fc-controls">
-                        <textarea name="Notes" cols="40" rows="3" id="bd-6b2c0e85db4fc-Notes"></textarea>
+                <div class="bd-6b2c134587cef-control-group">
+                    <label for="bd-6b2c134587cef-Notes" class="bd-6b2c134587cef-control-label">Notes:</label>
+                    <div class="bd-6b2c134587cef-controls">
+                        <textarea name="Notes" cols="40" rows="3" id="bd-6b2c134587cef-Notes"></textarea>
                     </div>
                 </div>
             </div>
             <div>
-                <button id="bd-6b2c0e85db4fc-grievanceFormSubmitBtn">Submit</button>
+                <button id="bd-6b2c134587cef-grievanceFormSubmitBtn">Submit</button>
             </div>
         </form>
     `;
     document.getElementById("bd-grievance").innerHTML = grievanceTemplate;
 
     //add listeners
-    document.getElementById("bd-6b2c0e85db4fc-grievanceFormSubmitBtn").addEventListener("click", submitGrievanceForm);
-    document.getElementById("bd-6b2c0e85db4fc-SubmitterDifferent_Yes").addEventListener("change", submitterDifferent);
-    document.getElementById("bd-6b2c0e85db4fc-SubmitterDifferent_No").addEventListener("change", submitterDifferent);
-    const pocFields = document.querySelectorAll('.bd-6b2c0e85db4fc-poc');
+    document.getElementById("bd-6b2c134587cef-grievanceFormSubmitBtn").addEventListener("click", submitGrievanceForm);
+    document.getElementById("bd-6b2c134587cef-SubmitterDifferent_Yes").addEventListener("change", submitterDifferent);
+    document.getElementById("bd-6b2c134587cef-SubmitterDifferent_No").addEventListener("change", submitterDifferent);
+    const pocFields = document.querySelectorAll('.bd-6b2c134587cef-poc');
     for (let i = 0; i < pocFields.length; i++) {
         pocFields[i].addEventListener('change', requesterPhoneEmailValidation);
     }
@@ -196,12 +196,12 @@ function initGrievanceForm() {
 initGrievanceForm();
 
 function submitGrievanceForm(e) {
-    let form = document.getElementById("bd-6b2c0e85db4fc-grievanceForm");
+    let form = document.getElementById("bd-6b2c134587cef-grievanceForm");
 
     form.classList.add('validated');
 
     if (form.checkValidity()) {
-        const formFields = document.getElementById("bd-6b2c0e85db4fc-grievanceForm").elements;
+        const formFields = document.getElementById("bd-6b2c134587cef-grievanceForm").elements;
         let postObj = {};
         for (let i = 0; i < formFields.length; i++) {
             const item = formFields.item(i);
@@ -234,7 +234,7 @@ function submitGrievanceForm(e) {
                 }
             }
         };
-        xhr.open("POST", "https:\/\/api.staging.bluedag.com\/js\/grievance\/submit?jsAuth=0rWngXkGtY5u60vrHOJdgMgmqxSJHeKtIozSDoDp4OLaBqmhNIXKgBHiT9jaZIVK");
+        xhr.open("POST", "https:\/\/api.dev.bluedag.com\/js\/grievance\/submit?jsAuth=Rfs4GmpJBmkRHLHll9yITo64FNPJrzdh1n2kYjtLJgN1ajwrkhgmfn2GCfueQbbo");
         xhr.setRequestHeader("Content-Type", "application/json");
         xhr.send(JSON.stringify(postObj));
 
@@ -245,11 +245,11 @@ function submitGrievanceForm(e) {
 function submitterDifferent(e) {
     const isSubmitterDifferent = e.target.value;
     if (typeof isSubmitterDifferent !== "undefined") {
-        let submitterFields = document.getElementById("bd-6b2c0e85db4fc-submitterDetails");
-        let submitterFirstNameField = document.getElementById("bd-6b2c0e85db4fc-SubmitterFirstName");
-        let submitterLastNameField = document.getElementById("bd-6b2c0e85db4fc-SubmitterLastName");
-        let submitterEmail = document.getElementById("bd-6b2c0e85db4fc-SubmitterEmail");
-        let submitterPhone = document.getElementById("bd-6b2c0e85db4fc-SubmitterPhone");
+        let submitterFields = document.getElementById("bd-6b2c134587cef-submitterDetails");
+        let submitterFirstNameField = document.getElementById("bd-6b2c134587cef-SubmitterFirstName");
+        let submitterLastNameField = document.getElementById("bd-6b2c134587cef-SubmitterLastName");
+        let submitterEmail = document.getElementById("bd-6b2c134587cef-SubmitterEmail");
+        let submitterPhone = document.getElementById("bd-6b2c134587cef-SubmitterPhone");
 
         if (typeof submitterFields !== "undefined") {
             if (isSubmitterDifferent === "yes") {
